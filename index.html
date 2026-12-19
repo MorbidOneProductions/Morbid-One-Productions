@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Morbid One Productions</title>
+
+<style>
+
+* {
+box-sizing: border-box;
+}
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+margin: 0;
+background: #09060e;
+color: white;
+font-family: Georgia, serif;
+text-align: center;
+}
+
+header {
+background: #13091d;
+padding: 25px;
+border-bottom: 2px solid #8a2be2;
+}
+
+h1 {
+color: #c084fc;
+font-size: clamp(30px, 5vw, 52px);
+text-shadow: 0 0 20px #8124c5;
+}
+
+nav a {
+color: white;
+text-decoration: none;
+margin: 10px;
+display: inline-block;
+font-size: 17px;
+}
+
+nav a:hover {
+color: #c084fc;
+}
+
+.hero {
+padding: 85px 20px;
+background: radial-gradient(
+ellipse at center,
+#35134c 0%,
+#09060e 75%
+);
+}
+
+.hero img {
+max-width: 300px;
+width: 80%;
+filter: drop-shadow(0 0 25px #8124c5);
+}
+
+.hero h2 {
+font-size: clamp(26px, 4vw, 38px);
+color: #e9d5ff;
+}
+
+.hero p {
+font-size: 19px;
+color: #ccc;
+}
+
+section {
+padding: 60px 20px;
+max-width: 1100px;
+margin: auto;
+}
+
+section h2 {
+color: #c084fc;
+font-size: 32px;
+}
+
+.event {
+background: #180d23;
+border: 1px solid #69269e;
+border-radius: 12px;
+padding: 25px;
+margin: 25px auto;
+max-width: 700px;
+}
+
+.event img {
+max-width: 100%;
+width: 450px;
+border-radius: 8px;
+}
+
+.event h3 {
+color: #d8b4fe;
+font-size: 26px;
+}
+
+p {
+line-height: 1.7;
+}
+
+footer {
+background: #13091d;
+padding: 30px;
+color: #aaa;
+border-top: 1px solid #69269e;
+}
+
+.fog {
+position: relative;
+overflow: hidden;
+}
+
+.fog::before {
+content: "";
+position: absolute;
+inset: 0;
+background: radial-gradient(
+ellipse,
+rgba(170,120,210,0.12),
+transparent 70%
+);
+animation: drift 12s ease-in-out infinite alternate;
+pointer-events: none;
+}
+
+@keyframes drift {
+from {
+transform: translateX(-20%);
+}
+to {
+transform: translateX(20%);
+}
+}
+
+@media (prefers-reduced-motion: reduce) {
+.fog::before {
+animation: none;
+}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>MORBID ONE PRODUCTIONS</h1>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About Us</a>
+<a href="#events">Our Events</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<div class="hero fog" id="home">
+
+<img
+src="Morbid%20One%20Productions%2C%20llc%20%20-%20logo.png"
+alt="Morbid One Productions Logo"
+>
+
+<h2>Where the Unconventional Comes Alive</h2>
+
+<p>
+Immersive Events. Alternative Culture.
+Unforgettable Experiences.
+</p>
+
+</div>
+
+<section id="about">
+
+<h2>Welcome to Morbid One Productions</h2>
+
+<p>
+Morbid One Productions is a family-run
+event production company dedicated to
+bringing people together through unique,
+creative, and unconventional experiences.
+</p>
+
+<p>
+We celebrate individuality, alternative
+culture, independent artists, and the
+communities that make our events possible.
+</p>
+
+</section>
+
+<section id="events">
+
+<h2>Explore Our Productions</h2>
+
+<div class="event">
+
+<img
+src="Macabre%20Bazaar%20-%20Logo.png"
+alt="The Macabre Bazaar Logo"
+>
+
+<h3>The Macabre Bazaar</h3>
+
+<p>
+A celebration of gothic, alternative,
+punk, emo, and unconventional culture.
+Discover unique vendors, entertainment,
+art, music, and a community where
+everyone belongs.
+</p>
+
+</div>
+
+<div class="event">
+
+<img
+src="Whiskey%20Rodeo%20-%20Promo%20Flyer.png"
+alt="Whiskey Rodeo Promotional Artwork"
+>
+
+<h3>The Whiskey Rodeo</h3>
+
+<p>
+A western-inspired celebration bringing
+together spirits, entertainment,
+independent businesses, and memorable
+experiences.
+</p>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Connect With Us</h2>
+
+<p>
+Interested in becoming a vendor,
+sponsoring an event, or learning more
+about Morbid One Productions?
+</p>
+
+<p>
+Connect with our team through our
+official social media channels.
+</p>
+
+</section>
+
+<footer>
+
+<p>
+Morbid One Productions, LLC
+</p>
+
+<p>
+Evansville, Indiana
+</p>
+
+<p>
+Where the Unconventional Comes Alive
+</p>
+
+</footer>
+
+</body>
+</html>
