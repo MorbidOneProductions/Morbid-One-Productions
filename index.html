@@ -49,20 +49,29 @@ nav a:hover {
 color: #c084fc;
 }
 
-.hero {
-padding: 85px 20px;
+hero {
+min-height: 100vh;
+min-height: 100svh;
+padding: 30px 20px 60px;
+
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+
 background: radial-gradient(
 ellipse at center,
 #35134c 0%,
-#09060e 75%
+#15091f 45%,
+#050308 100%
 );
+
+position: relative;
+overflow: hidden;
 }
 
 .hero img {
-max-width: 300px;
-width: 80%;
-filter: drop-shadow(0 0 25px #8124c5);
-}
+width: 95%;
 
 .hero h2 {
 font-size: clamp(26px, 4vw, 38px);
